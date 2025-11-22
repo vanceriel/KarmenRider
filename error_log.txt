@@ -1,0 +1,17 @@
+[07-Nov-2024 12:39:51 UTC] 
+[07-Nov-2024 12:57:25 UTC] 
+[08-Nov-2024 10:29:06 UTC] PHP Warning:  require_once(dbConnect.php): Failed to open stream: No such file or directory in C:\Users\tanji\Documents\GitHub\UsedCarDealer\index.php on line 12
+[08-Nov-2024 10:29:06 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'dbConnect.php' (include_path='.;C:\php\pear') in C:\Users\tanji\Documents\GitHub\UsedCarDealer\index.php:12
+Stack trace:
+#0 {main}
+  thrown in C:\Users\tanji\Documents\GitHub\UsedCarDealer\index.php on line 12
+[08-Nov-2024 10:29:10 UTC] PHP Warning:  require_once(dbConnect.php): Failed to open stream: No such file or directory in C:\Users\tanji\Documents\GitHub\UsedCarDealer\index.php on line 12
+[08-Nov-2024 10:29:10 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'dbConnect.php' (include_path='.;C:\php\pear') in C:\Users\tanji\Documents\GitHub\UsedCarDealer\index.php:12
+Stack trace:
+#0 {main}
+  thrown in C:\Users\tanji\Documents\GitHub\UsedCarDealer\index.php on line 12
+[08-Nov-2024 10:29:15 UTC] PHP Warning:  require_once(dbConnect.php): Failed to open stream: No such file or directory in C:\Users\tanji\Documents\GitHub\UsedCarDealer\index.php on line 12
+[08-Nov-2024 10:29:15 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'dbConnect.php' (include_path='.;C:\php\pear') in C:\Users\tanji\Documents\GitHub\UsedCarDealer\index.php:12
+Stack trace:
+#0 {main}
+  thrown in C:\Users\tanji\Documents\GitHub\UsedCarDealer\index.php on line 12
